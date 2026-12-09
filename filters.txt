@@ -84,8 +84,8 @@ m.youtube.com##.expandableMetadataRendererHost
 m.youtube.com##.ytVideoDescriptionYouchatSectionViewModelHost
 ! 28 May 2026 https://m.youtube.com
 m.youtube.com##.ytInputComposerButtonViewModelHost
-! 16 Aug 2026 https://m.youtube.com
-m.youtube.com##.you-chat-entrypoint-button
+! 9 Dec 2026 https://m.youtube.com
+m.youtube.com##.you-chat-entrypoint-button.ytCompactifyVideoActionBarViewModelActionButton.ytSpecButtonViewModelHost
 m.youtube.com##.ytCarouselTitleViewModelNavigation
 ! 16 Aug 2026 https://m.youtube.com
 m.youtube.com##yt-carousel-item-view-model.ytCarouselItemViewModelHost:nth-of-type(2)
